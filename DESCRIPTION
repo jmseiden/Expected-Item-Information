@@ -1,0 +1,14 @@
+Package: eii
+Title: Expected Item Information
+Version: 0.0.0.9000
+Authors@R: 
+    c(person("Jonathan", "Seiden", email = "jonathan.seiden@vanderbilt.edu", role = c("aut", "cre", "man")),
+    person("Zachary", "Himmelsbach", role = c("aut")))
+Description: The expected item information function generates the expectation for information for item parameters generated from an item-response theory model. Users input either raw item parameters as a dataframe or a fitted ltm model and specify a target population of interest. The package computes the expected item information for each item given these inputs. 
+License: CC BY-NC-ND
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+	dplyr (>= 1.1.4),
+	ltm (>= 1.2)
